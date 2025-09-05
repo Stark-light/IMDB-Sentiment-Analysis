@@ -1,1 +1,2 @@
 # IMDB-Sentiment-Analysis
+This project performs sentiment analysis on the IMDB movie reviews dataset using Recurrent Neural Networks (RNN). It involves data preprocessing, tokenization, and sequence padding, followed by building and training an RNN model to classify reviews as positive or negative. The project demonstrates how deep learning techniques can capture contextual information in text for effective sentiment prediction.
